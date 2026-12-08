@@ -1,0 +1,340 @@
+{
+  "format": "qzero-signature-study-v1",
+  "recordedAt": "2026-12-08T20:20:31.948999+00:00",
+  "runtime": {
+    "python": "3.12.14",
+    "cryptography": "51.0.1",
+    "openssl": "OpenSSL 4.1.1 1 Dec 2026",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD"
+  },
+  "shrincsRevision": "f6ec72bce4835a4b881a759c464c34c1aeb6d7a8",
+  "signatureCsvSha256": "d63891b6bbc7076b8e7b2b7e8c8e6a8ed346d45f1b2f77c2d37f49a9e21c364a",
+  "wycheproofRevision": "c0cfeee0654850a5f407628a00381e6e685227cd",
+  "wycheproof": {
+    "valid": 232,
+    "invalid": 310
+  },
+  "warmupsPerPath": 2,
+  "measuredPerPath": 9,
+  "vectors": [
+    {
+      "vector": "UXMSS leaf 1",
+      "signatureBytes": {
+        "shrincs": 548,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          981000,
+          981200,
+          1011200,
+          982100,
+          979900,
+          981700,
+          992400,
+          983600,
+          980400
+        ],
+        "p521": [
+          1136100,
+          1144600,
+          1137900,
+          1143300,
+          1146800,
+          1145600,
+          1153700,
+          1145900,
+          1145400
+        ],
+        "hybrid": [
+          2123600,
+          2118900,
+          2120900,
+          2136800,
+          2118800,
+          2131400,
+          2140400,
+          2135000,
+          2133600
+        ]
+      },
+      "medianMs": {
+        "shrincs": 0.9817,
+        "p521": 1.1454,
+        "hybrid": 2.1314
+      }
+    },
+    {
+      "vector": "UXMSS leaf 3",
+      "signatureBytes": {
+        "shrincs": 580,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          998400,
+          992300,
+          990100,
+          988500,
+          1011500,
+          993400,
+          990700,
+          987500,
+          988900
+        ],
+        "p521": [
+          1150900,
+          1144200,
+          1142400,
+          1152800,
+          1147200,
+          1140600,
+          1141200,
+          1151700,
+          1149400
+        ],
+        "hybrid": [
+          2155700,
+          2132800,
+          2143400,
+          2127200,
+          2137200,
+          2132800,
+          2140200,
+          2319500,
+          2149300
+        ]
+      },
+      "medianMs": {
+        "shrincs": 0.9907,
+        "p521": 1.1472,
+        "hybrid": 2.1402
+      }
+    },
+    {
+      "vector": "BXMSS leaf 23",
+      "signatureBytes": {
+        "shrincs": 612,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          993200,
+          993600,
+          997900,
+          997900,
+          995000,
+          996700,
+          996100,
+          993700,
+          994300
+        ],
+        "p521": [
+          1138700,
+          1149600,
+          1153500,
+          1139900,
+          1141500,
+          1135100,
+          1137600,
+          1137800,
+          1137400
+        ],
+        "hybrid": [
+          2134800,
+          2193100,
+          2155500,
+          2131100,
+          2135400,
+          2148200,
+          2144400,
+          2133100,
+          2152000
+        ]
+      },
+      "medianMs": {
+        "shrincs": 0.995,
+        "p521": 1.1387,
+        "hybrid": 2.1444
+      }
+    },
+    {
+      "vector": "Stateless",
+      "signatureBytes": {
+        "shrincs": 5777,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          6697000,
+          6724500,
+          6839700,
+          6797100,
+          6801700,
+          6746000,
+          6782900,
+          6786100,
+          6950700
+        ],
+        "p521": [
+          1184800,
+          1150100,
+          1146800,
+          1148000,
+          1144800,
+          1141400,
+          1174500,
+          1162900,
+          1149300
+        ],
+        "hybrid": [
+          7907200,
+          7901400,
+          7882800,
+          7948100,
+          8040400,
+          7860900,
+          7987100,
+          8032400,
+          7903200
+        ]
+      },
+      "medianMs": {
+        "shrincs": 6.7861,
+        "p521": 1.1493,
+        "hybrid": 7.9072
+      }
+    },
+    {
+      "vector": "UXMSS leaf 65",
+      "signatureBytes": {
+        "shrincs": 1579,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          1234700,
+          1235300,
+          1238500,
+          1233300,
+          1231900,
+          1231600,
+          1232800,
+          1233500,
+          1259300
+        ],
+        "p521": [
+          1142000,
+          1137400,
+          1677000,
+          1136100,
+          1138700,
+          1145700,
+          1139200,
+          1138800,
+          1146900
+        ],
+        "hybrid": [
+          2372600,
+          2457500,
+          2440700,
+          2372500,
+          2390600,
+          2378100,
+          2374300,
+          2390500,
+          2740500
+        ]
+      },
+      "medianMs": {
+        "shrincs": 1.2335,
+        "p521": 1.1392,
+        "hybrid": 2.3905
+      }
+    },
+    {
+      "vector": "UXMSS leaf 255",
+      "signatureBytes": {
+        "shrincs": 4619,
+        "p521": 137
+      },
+      "negativeChecks": {
+        "changedShrincs": false,
+        "changedP521": false,
+        "changedMessage": false,
+        "differentSignedMessages": false
+      },
+      "verificationNs": {
+        "shrincs": [
+          1981400,
+          1963200,
+          1959700,
+          1969800,
+          1971500,
+          2020500,
+          1957600,
+          1952400,
+          2028900
+        ],
+        "p521": [
+          1147800,
+          1144800,
+          1155900,
+          1149600,
+          1153000,
+          1141400,
+          1156500,
+          1158900,
+          1139400
+        ],
+        "hybrid": [
+          3124400,
+          3106200,
+          3115200,
+          3111300,
+          3103000,
+          3136300,
+          3124700,
+          3113700,
+          3604400
+        ]
+      },
+      "medianMs": {
+        "shrincs": 1.9698,
+        "p521": 1.1496,
+        "hybrid": 3.1152
+      }
+    }
+  ]
+}
