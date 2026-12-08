@@ -1,0 +1,8 @@
+{
+  "name": "qzero-research-kit",
+  "private": true,
+  "engines": { "node": ">=22.13.0" },
+  "scripts": {
+    "test": "node verify-run-archive.mjs qzero-ring-v1-173-733.zip 1a5e3cf8e76bf1016bde203a03594a0d2390b04311a596df60f099e5c2595ff8"
+  }
+}
