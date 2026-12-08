@@ -1,4 +1,5 @@
 * text=auto eol=lf
 *.zip -text
+*.tgz -text
 verify-run-archive.mjs -text
 reports/signatures-v1/*.json -text

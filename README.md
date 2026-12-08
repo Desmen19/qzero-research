@@ -2,6 +2,10 @@
 
 Reproduce QZERO’s three CPU signature experiments or verify receipts from the ten-minute CPU/GPU workstation run.
 
+## Contribute from your desktop
+
+[Download the desktop node](https://github.com/Desmen19/qzero-research/raw/refs/heads/main/desktop/qzero-desktop.tgz) and follow the [setup and command guide](desktop/README.md). From the extracted folder, `node node.js run --public` submits one CPU batch and prints its public receipt link. The guide also covers native GPU setup, private coordinators and all command parameters.
+
 ## Reproduce the Phase 10 signature study
 
 With Python 3.12 installed, open a terminal in this repository and run one command:
